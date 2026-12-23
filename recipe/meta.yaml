@@ -3,7 +3,7 @@
 
 package:
   name: r-hypergeo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bf379a5d5543ca20b7ac779555f504a3b98f421abadf782676c161426e6570e4
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
